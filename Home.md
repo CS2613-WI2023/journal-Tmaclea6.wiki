@@ -1,1 +1,1 @@
-##Welcome to Tyler's Journal wiki!
+#Welcome to Tyler's Journal wiki!
