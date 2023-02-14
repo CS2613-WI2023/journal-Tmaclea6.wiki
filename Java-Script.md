@@ -20,10 +20,12 @@ Safety finder also makes use of several libraries and packages managed by node.j
 firstly there is pidgeion maps, a open source map tool that allows us to place the markers it also uses react useState to create a stateful application. this is useful for populating the markers as previously described.
 
 ## Supported Paradigms:
-Python supports structured, object oriented and functional programming. It has a large standard library that encompass' a lot of required functionality for many tasks built in.  
+Javascript supports functional, object-oriented, procedural, and prototypal programming. Either making use of the Class key word to designate an object or by coding the procedures function by function or making use of the advantages of each java script is a language for many applications. Javascript also allows for asynchronous code execution with the async keyword which makes it exceptional for web applications using promises for API response. To make an asynchronous call we set a variable equal to await asyncronousFunction(); inside a funciton designated as async, this is the simplest way but it can be expanded on with a promise and response framework by creating an empty promise and filling its .then(), .complete() and other functions to specify actions on the promise at any point into its asynchronous execution.      
 
 ## Under the Hood:
-python is an interpreted scripting language but is very versatile. python manages memory with a private heap that is automatically garbage collected. 
+
+Javascript is a High-Level language in that many basic operations are included in the standard library for you and it is memory-managed and garbage collected. Javascripts automatic garbage collection means the developer can spend more time creating responsive software instead of fiddling with memory leaks and heap allocation. Additionally Javascript is just in time compiled which means it is converted to low level machine code for very high performance in browser.    
+ 
 ### References:
 https://www.w3schools.com/js/js_class_inheritance.asp
 
