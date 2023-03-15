@@ -3,12 +3,19 @@
 Racket uses '()' to denote all definitions and function calls. everything in racket is a function or a value.
 
 Defining a function: use the key word 'define' inside parentheses followed by the function name in parentheses with the parameters then the function body before the final closing parenthesis.
+
  Example:
+
      (define (mysquarefunciton varin)
+
         ;do things to varin
+
         (* var var)
+
      )
+
 Defining a variable:
+
 Defining a variable is alot like defining a function but without the inner parentheses.
 
 Example:
