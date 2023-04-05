@@ -57,6 +57,11 @@ imperative programming.
 procedural programming.
 object-oriented programming (OOP)
 
+The following is a class declaration described from matlabs docs:
+
+![image](https://user-images.githubusercontent.com/60271478/230094352-1bd72a2a-b31f-44a6-8ee5-8aeadd94be3c.png)
+
+
 
 ## Under the Hood:
 
