@@ -1,3 +1,6 @@
+## My experience in matlab:
+
+I have had 4 months of Co-op experience completly in matlab at the UNB MRI lab. The UNB MRI lab is not a medical MRI lab but instead, a branch pf the UNB physics department that uses MRI machines for theoretical experiments and industrial applications. I worked on a viriety of their MRI data processing software all written in Matlab. The most prominent of these programs is called Fredalax which was used to plot T1/T2 decay data straight from the MRI machine. This is done by utilizing an inverse laplast transformation algorithm liscensed from Schlumberger then we plot both the signal decays in matlab in a few diffrent ways there is one 3D display which shows a 3D model of the test sample and another which shows the peaks. 
 
 ## Syntax and semantics:
 Conditionals:
@@ -27,11 +30,32 @@ for r = 1:5 will loop 5 times with r values 1-5
 matlab is vector/matrix based so its primary data structure is the matrix which can be indexed with brackets:
 
 mat(1) returns the first row of the matrix:
+  
+specific parts of matrixceies can be selected in the same way we specify bounds of iteration : 
 
-specific parts of matrixceies can be selected in the same way we specify bounds of iteration  
+mat(1,3:7)
+selects columns 3 to 7 of row one and the same format can be done with rows.
+
+Another important data structure in matlab is tables tables are an eazy way to load in data as cells from a CSV file and this can be easily converted into a array with the table2array() function.
+
+some interesting libraries that can be optionally installed in matlab are simulink drone control which adds functionality for programming drone flight paths and sensor opperations,
+
+another is the curve fitting package which allows various algorithms of curve fitting with very little code. 
+
+
 
  
 ## Supported Paradigms:
+
+functional programming.
+Functions in matlab are created as follows:
+function y = knn(traning,val,distanceMap)
+	;y is the return value knn  is the function name and the input variables are in the brackets
+end
+
+imperative programming.
+procedural programming.
+object-oriented programming (OOP)
 
 
 ## Under the Hood:
@@ -66,3 +90,4 @@ https://www.mathworks.com/matlabcentral/answers/365256-convert-matrix-in-single-
 https://dataaspirant.com/k-nearest-neighbor-classifier-intro/#:~:text=K%2Dnearest%20neighbor%20(Knn)%20algorithm%20pseudocode%3A&text=Xi%20denotes%20feature%20values,Xi%20for%20each%20i.&text=Let%20x%20be%20a%20point,using%20k%2Dnearest%20neighbor%20algorithms.
 
 
+[Schlumberger](https://en.wikipedia.org/wiki/Schlumberger)
