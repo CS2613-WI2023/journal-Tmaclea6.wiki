@@ -18,12 +18,17 @@ datain = [scalene isosceles equilateral ri rs];
 </body>
 </html>
 
-conditional branches are simple in matlab, no need for brackets containning the statment only parenthesis containing your condition then an end after the branch to declair termination. 
+conditional branches are simple in matlab, no need for brackets containning the statment only parenthesis containing your condition then an end after the branch to declair termination. and for loops are similar, you can specify the iteration value and use the colon to specify its bounds for example:
+for r = 1:5 will loop 5 times with r values 1-5
 
 
 ## Data Structures and Libraries:
 
+matlab is vector/matrix based so its primary data structure is the matrix which can be indexed with brackets:
 
+mat(1) returns the first row of the matrix:
+
+specific parts of matrixceies can be selected in the same way we specify bounds of iteration  
 
  
 ## Supported Paradigms:
