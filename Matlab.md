@@ -54,8 +54,10 @@ function y = knn(traning,val,distanceMap)
 end
 
 imperative programming.
+
 procedural programming.
-object-oriented programming (OOP)
+
+object-oriented programming
 
 The following is a class declaration described from matlabs docs:
 
@@ -64,7 +66,7 @@ The following is a class declaration described from matlabs docs:
 
 
 ## Under the Hood:
-
+Matlab is an interpreted language which means int interprets the code at runtime into runnable code. MatLab also has a extrernal compiler for creating executable distributrions that can run on other machines. there executibles are often bundled with the matlab runtime environment which is a condenced version of the matlab language inside the .exe that is only used to run the specific application on a machine without a standalone matlab lang installation. 
 
 ### Relevant links used:
 
